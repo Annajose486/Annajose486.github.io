@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anna Jose – Java Backend Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Anna Jose, a Java backend software engineer in Bangalore. Shows her summary, key achievements, skills, work on a telecom API gateway, education and contact links. A single-page developer resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#f7f8fa;--surface:#ffffff;--text:#16202e;--muted:#5b677a;--accent:#2457d6;--accent-soft:#e6edfc;--border:#e2e6ee;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0f141c;--surface:#171e29;--text:#e8edf5;--muted:#9aa7bb;--accent:#7aa2ff;--accent-soft:#1c2a47;--border:#273245;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0f141c;--surface:#171e29;--text:#e8edf5;--muted:#9aa7bb;--accent:#7aa2ff;--accent-soft:#1c2a47;--border:#273245;color-scheme:dark;}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px 20px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+header{padding:64px 0 40px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:16px 0 8px}
+.role{font-size:19px;color:var(--muted);margin:0 0 20px}
+.lead{max-width:640px;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+section{padding:36px 0}
+h2{font-size:24px;margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px}
+.stat b{display:block;font-size:30px;color:var(--accent);line-height:1.2}
+.stat span{color:var(--muted);font-size:14px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.skills h3{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--accent-soft);color:var(--text);padding:3px 10px;border-radius:6px;font-size:13px}
+.job h3{margin:0;font-size:19px}
+.meta{color:var(--muted);font-size:14px;margin:2px 0 12px}
+.job h4{margin:18px 0 6px;font-size:15px;color:var(--accent)}
+ul{margin:0;padding-left:20px}
+li{margin:5px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+footer{padding:40px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--border);margin-top:20px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#impact">Impact</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></nav>
+
+<div class="wrap">
+<header>
+  <span class="tag">Open to opportunities</span>
+  <h1>Anna Jose</h1>
+  <p class="role">Software Engineer · Java, Spring Boot, Microservices, Kafka, AWS</p>
+  <p class="lead">I build secure, high-volume REST APIs and microservices for enterprise telecom clients. 2.8 years of experience, based in Bangalore.</p>
+  <div class="btns">
+    <a class="btn primary" href="#contact">Get in touch</a>
+    <a class="btn" href="https://linkedin.com/in/janna4623">LinkedIn</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I am a software engineer who builds and supports low-latency REST APIs for large telecom clients. I work with Java 8 and 17, Spring Boot, Redis, MySQL, Kafka and AWS EKS. I enjoy deployment automation, production debugging and clear API documentation, and I work in Agile teams of 5–10 engineers.</p>
+</section>
+
+<section id="impact">
+  <h2>Key achievements</h2>
+  <div class="stats">
+    <div class="card stat"><b>100+</b><span>REST APIs delivered in the Vodafone API gateway, serving millions of requests per day</span></div>
+    <div class="card stat"><b>100+</b><span>endpoints secured with JWT, role-based access and Redis rate limiting</span></div>
+    <div class="card stat"><b>Kafka</b><span>integration with an upstream system for asynchronous event processing</span></div>
+    <div class="card stat"><b>80%+</b><span>JUnit and Mockito coverage, with zero-downtime rolling updates on AWS EKS</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <div class="card"><h3>Core</h3><div class="chips"><span>Java 8</span><span>Java 17</span><span>Streams &amp; Lambdas</span><span>REST API design</span><span>Microservices</span></div></div>
+    <div class="card"><h3>Frameworks</h3><div class="chips"><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span></div></div>
+    <div class="card"><h3>Data &amp; messaging</h3><div class="chips"><span>MySQL</span><span>Redis</span><span>Apache Kafka</span></div></div>
+    <div class="card"><h3>Security</h3><div class="chips"><span>JWT</span><span>OAuth2</span><span>Role-based access</span><span>Rate limiting</span></div></div>
+    <div class="card"><h3>Cloud &amp; DevOps</h3><div class="chips"><span>AWS EC2, S3, EKS</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>Maven</span><span>Git</span></div></div>
+    <div class="card"><h3>Testing &amp; monitoring</h3><div class="chips"><span>JUnit</span><span>Mockito</span><span>SonarQube</span><span>Prometheus</span><span>Grafana</span></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card job">
+    <h3>Software Engineer · 6D Technologies</h3>
+    <p class="meta">Bangalore · Mar 2024 – Present</p>
+    <p>Design, develop, test, deploy and support backend components for telecom clients across the full SDLC.</p>
+
+    <h4>VDRC (Vodafone) · Enterprise API Gateway Platform</h4>
+    <ul>
+      <li>Designed and maintained 100+ REST APIs with Java 17 and Spring Boot for multiple enterprise clients.</li>
+      <li>Implemented JWT authentication, role-based authorisation and Redis rate limiting across 100+ endpoints.</li>
+      <li>Applied circuit breaker patterns and integrated Spring Data JPA/Hibernate with MySQL across 3+ downstream telecom systems.</li>
+      <li>Built Kafka consumers in a Spring Boot service to process events from an upstream system, enabling asynchronous integration.</li>
+      <li>Automated deployment on AWS EKS with Docker, Kubernetes, Maven and CI/CD for zero-downtime rolling updates.</li>
+      <li>Monitored services with Prometheus and Grafana, and debugged production issues using kubectl and pod logs.</li>
+    </ul>
+
+    <h4>API Gateway (APIGW) Module · Internal product</h4>
+    <ul>
+      <li>Built Spring Boot REST APIs with request handling, exception handling and routing.</li>
+      <li>Wrote JUnit and Mockito tests (80%+ coverage) and used SonarQube for code quality.</li>
+    </ul>
+
+    <h4>Global telecom deliveries · Singtel, VIL, STC, StarHub</h4>
+    <ul><li>Delivered backend features with code reviews, bug fixing and requirement discussions.</li></ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education &amp; certification</h2>
+  <div class="two">
+    <div class="card"><b>B.Tech</b><br>Christ College of Engineering<br><span class="meta">2019 – 2023 · CGPA 9.13 / 10</span></div>
+    <div class="card"><b>AWS Knowledge: Compute</b><br>Training badge, Amazon Web Services Training and Certification<br><span class="meta">2026</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I am open to new Java backend roles. The best way to reach me is by email.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:annajose486@gmail.com">annajose486@gmail.com</a>
+    <a class="btn" href="https://linkedin.com/in/janna4623">linkedin.com/in/janna4623</a>
+  </div>
+</section>
+</div>
+
+<footer><div class="wrap">© Anna Jose · Bangalore, India</div></footer>
+</body>
+</html>
